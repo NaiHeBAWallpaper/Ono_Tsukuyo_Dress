@@ -1,3 +1,5 @@
+![Ōno Tsukuyo (Dress) wallpaper preview](assets/loading.jpg)
+
 # Ōno Tsukuyo (Dress)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
